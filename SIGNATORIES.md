@@ -8,3 +8,4 @@ To sign, add one row at the end of the table in a pull request. No GitHub accoun
 | --- | --- | --- |
 | Gleb Kushnir | Founder | DevSecOps.cz |
 | Martin Mojdl | Platform Engineer | Cetin |
+| Richard Cibere | DevOps/SRE | Domat |
