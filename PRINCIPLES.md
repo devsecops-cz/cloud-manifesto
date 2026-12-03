@@ -65,7 +65,7 @@ Cost is decided when infrastructure is designed, not discovered on the invoice.
 
 If only one person knows how something works, it is not finished.
 
-- Every production component has a runbook: how to deploy, roll back, diagnose and recover.
+- Every production component has a runbook a person can follow: how to deploy, roll back, diagnose and recover.
 - Documentation lives in the repository next to the code; important decisions are recorded as ADRs.
 
 ## 8. AI that proposes, humans who decide
@@ -73,7 +73,7 @@ If only one person knows how something works, it is not finished.
 AI agents speed up our work; people stay accountable for every change.
 
 - AI may draft code, plans, reviews and pull requests.
-- A human reviews and approves every AI-made change before it is applied.
+- A human reviews and approves every AI-made change before it is applied. There is no approval without a review: whoever approves a change answers for it.
 - AI agents never hold apply rights to production.
 
 ## 9. Measured outcomes
