@@ -75,6 +75,7 @@ AI agents speed up our work; people stay accountable for every change.
 - AI may draft code, plans, reviews and pull requests.
 - A human reviews and approves every AI-made change before it is applied. There is no approval without a review: whoever approves a change answers for it.
 - AI agents never hold apply rights to production.
+- Every AI agent has its own identity with its own, narrower rights. An agent that runs under a person's credentials is that person, and its changes count as theirs.
 
 ## 9. Measured outcomes
 
