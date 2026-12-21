@@ -1,6 +1,6 @@
 # The Cloud Ownership Manifesto
 
-> **Draft for public review until 18 December 2026.** Open an issue with your critique: what is wrong, what is missing, where it would not work in your team. Agree with it? Sign it in [SIGNATORIES.md](SIGNATORIES.md).
+> **v1.0, published 21 December 2026.** Agree with it? Sign it in [SIGNATORIES.md](SIGNATORIES.md). See a gap or disagree? Open an issue or a pull request. The next public review is in December 2027.
 
 v1.0 · CC BY 4.0 · Written by [DevSecOps.cz](https://devsecops.cz)
 
